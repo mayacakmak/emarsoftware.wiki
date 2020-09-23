@@ -10,12 +10,13 @@ EMAR project team members who are helping run a design session, field study, or 
 
 ## Software Overview
 
+EMAR software uses is written in HTML/CSS/JavaScript and it runs on a Chrome browser. The software is split into two parts. The _back-end_ software runs on the robot side. It renders the robot's face and belly screens, receives and executes robot actions (like 'say' or 'setFace'), and captures user input and sensor data from the robot. All robot configuration data is stored in the cloud, on a [Firebase](https://firebase.com/) real-time database. The back-end software retrieves all relevant information from the database and sends back user input and sensor data to the database. The back-end does not run interaction programs; rather, it serves like a reactive shell that continuously waits to receive action commands and executes them when received.
+
+Commands are sent to the robot by updating parts of the database that correspond to a robot's state or actions. This can be done through _front-end_ tools such as the robot control interface (also referred to as the Wizard of Oz interface) that allows commanding all robot actions through its interface. Interactive robot programs are also written and executed on the front-end. A program runs on the developer side on the browser and sends commands to the robot back-end or waits to receive user data along the way. Other front-end tools allow creating content for the robot, such as faces with different facial expressions.
+
 ![System overview showing front end and back end](images/EMAR_Software_Overview.png )
 
-Architecture
-
-Tools
-
+The physical EMAR robot has two screens, the face and the belly. A browser in each screen (currently separate Nexus 7 and Nexus 10 tablets) runs the face and belly rendering tools. A robot can also be rendered on another computer or phone using the web and phone robot rendering tools that show both the face and belly screens. 
 
 ## Tutorials
 
