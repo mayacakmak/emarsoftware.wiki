@@ -14,9 +14,16 @@ EMAR software uses is written in HTML/CSS/JavaScript and it runs on a Chrome bro
 
 Commands are sent to the robot by updating parts of the database that correspond to a robot's state or actions. This can be done through _front-end_ tools such as the robot control interface (also referred to as the Wizard of Oz interface) that allows commanding all robot actions through its interface. Interactive robot programs are also written and executed on the front-end. A program runs on the developer side on the browser and sends commands to the robot back-end or waits to receive user data along the way. Other front-end tools allow creating content for the robot, such as faces with different facial expressions.
 
-![System overview showing front end and back end](images/EMAR_Software_Overview.png )
+![System overview showing front end and back end](images/EMAR_Software_Overview.png)
 
-The physical EMAR robot has two screens, the face and the belly. A browser in each screen (currently separate Nexus 7 and Nexus 10 tablets) runs the face and belly rendering tools. A robot can also be rendered on another computer or phone using the web and phone robot rendering tools that show both the face and belly screens. 
+The physical EMAR robot has two screens, the face and the belly. A browser in each screen (currently separate Nexus 7 and Nexus 10 tablets) runs the face and belly rendering tools. A robot can also be rendered on another computer or phone using the web and phone robot rendering tools that show both the face and belly screens. As we are exploring many different robot designs and applications in the EMAR project, the robot software supports multiple _robot identities_. Each robot ID has its own content (robot faces, belly screens, sounds, etcetera). The robot API (application programming interface) automatically adapts to the content. For example the function `robot.setFace(faceID)` will be valid for a different set of `faceID` values on each robot depending on which faces are added to that robot ID and how they are named. As a result of the changing API, each robot program is associated with a particular robot ID, as it might not work on others. We usually create one or more new robot IDs for each project within EMAR. For tutorials below you will use the 'Tutorial Robot' ID.
+
+The main page for the EMAR software tools is in the Github pages of this software repository, here:
+[https://mayacakmak.github.io/emarsoftware/](https://mayacakmak.github.io/emarsoftware/)
+
+The page has links to three different sub-categories of tools. The robot back-end tools will often need to be accessed on the robot side, but might also be used for debugging or visualizing a robot on a separate browser or phone on the developer side. The robot front end tools and the robot programming tools are used by the designer, researcher, or developer on a desktop browser. More details about each tool is included in the tutorials below.
+
+![Screenshots from the main page and the three tool category pages](images/EMAR_software_tools.png)
 
 ## Tutorials
 
