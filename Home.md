@@ -10,6 +10,7 @@ EMAR project team members who are helping run a design session, field study, or 
 
 ## Software Overview
 
+![System overview showing front end and back end](images/EMAR_Software_Overview.png )
 
 Architecture
 
