@@ -29,21 +29,21 @@ The page has links to three different sub-categories of tools. The robot back-en
 
 ### Level 1
 
-* [Starting and testing a robot]()
-* [Remotely controlling a robot]()
-* [Running existing programs on a robot]()
+* [Starting and testing a robot](starting_testing_robot.md)
+* [Remotely controlling a robot](remotely_controlling_robot.md)
+* [Running existing programs on a robot](running_existing_programs_robot.md)
 
 ### Level 2
 
-* [Configuring a robot and managing content]()
-* [Creating new robot faces]()
-* [Creating new robot belly screens]()
-* [Writing new programs]()
+* [Configuring a robot and managing content](configuring_robot_managing_content.md)
+* [Creating new robot faces](creating_new_robot_faces.md)
+* [Creating new robot belly screens](creating_new_robot_belly_screens.md)
+* [Writing new programs](writing_new_programs.md)
 
 ### Level 3
 
-* [Getting started as a developer]()
-* [Development process and conventions]()
-* [Adding new actions to the robot programming API]()
-* [Adding new inputs/events to the robot programming API]()
+* [Getting started as a developer](getting_started_as_developer.md)
+* [Development process and conventions](development_process_conventions.md)
+* [Adding new actions to the robot programming API](adding_new_actions.md)
+* [Adding new inputs/events to the robot programming API](adding_new_inputs.md)
 
