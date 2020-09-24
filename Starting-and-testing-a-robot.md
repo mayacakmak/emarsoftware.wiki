@@ -19,4 +19,4 @@ Same for belly renderer. (Include screen shot or image).
 
 
 
-[>> Go back to the list of tutorials](https://github.com/mayacakmak/emarsoftware/wiki#tutorials)
+[<< Go back to the list of tutorials](https://github.com/mayacakmak/emarsoftware/wiki#tutorials)
