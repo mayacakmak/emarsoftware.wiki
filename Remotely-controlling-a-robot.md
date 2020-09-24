@@ -10,14 +10,14 @@ Start front end tools and select the same robot ID from the top right dropdown m
 
 (Screenshot of the interface).
 
-## Set the robot face
+### Set the robot face
 
-## Set the robot belly
+### Set the robot belly
 
-## Make the robot speak
+### Make the robot speak
 
-## Set speech bubble text
+### Set speech bubble text
 
-## Play sound
+### Play sound
 
 [<< Go back to the list of tutorials](https://github.com/mayacakmak/emarsoftware/wiki#tutorials)
