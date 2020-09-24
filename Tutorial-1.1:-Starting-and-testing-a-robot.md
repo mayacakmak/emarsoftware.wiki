@@ -11,7 +11,7 @@ Same for belly renderer. (Include screen shot or image).
 
 ## Web Robot
 
-(Include screenshot)
+![](https://i.imgur.com/0W9GHNO.png)
 
 ## Phone robot
 
