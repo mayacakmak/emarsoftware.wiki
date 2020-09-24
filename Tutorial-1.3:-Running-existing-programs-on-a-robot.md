@@ -6,4 +6,6 @@ Open programming tools (link). Open 'Run programs' tool. Expand the list of prog
 
 (Screenshot)
 
+(We should have a few programs on there already. Each program should illustrate a few things. Explain here what to expect.)
+
 [<< Go back to the list of tutorials](https://github.com/mayacakmak/emarsoftware/wiki#tutorials)
