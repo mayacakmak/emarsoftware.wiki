@@ -29,7 +29,7 @@ The page has links to three different sub-categories of tools. The robot back-en
 
 ### Level 1
 
-* [Starting and testing a robot](starting_testing_robot.md)
+* [Starting and testing a robot](https://github.com/mayacakmak/emarsoftware/wiki/Tutorial-1.1:-Starting-and-testing-a-robot)
 * [Remotely controlling a robot](remotely_controlling_robot.md)
 * [Running existing programs on a robot](running_existing_programs_robot.md)
 
