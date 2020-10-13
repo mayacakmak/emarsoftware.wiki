@@ -30,20 +30,20 @@ The page has links to three different sub-categories of tools. The robot back-en
 ### Level 1
 
 * [Starting and testing a robot](https://github.com/mayacakmak/emarsoftware/wiki/Tutorial-1.1:-Starting-and-testing-a-robot)
-* [Remotely controlling a robot](remotely_controlling_robot.md)
-* [Running existing programs on a robot](running_existing_programs_robot.md)
+* [Remotely controlling a robot](https://github.com/mayacakmak/emarsoftware/wiki/Tutorial-1.2:-Remotely-controlling-a-robot)
+* [Running existing programs on a robot](https://github.com/mayacakmak/emarsoftware/wiki/Tutorial-1.3:-Running-existing-programs-on-a-robot)
 
 ### Level 2
 
-* [Configuring a robot and managing content](configuring_robot_managing_content.md)
-* [Creating new robot faces](creating_new_robot_faces.md)
-* [Creating new robot belly screens](creating_new_robot_belly_screens.md)
-* [Writing new programs](writing_new_programs.md)
+* [Configuring a robot and managing content](https://github.com/mayacakmak/emarsoftware/wiki/Tutorial-2.1:-Configuring-a-robot-and-managing-content)
+* [Creating new robot faces](https://github.com/mayacakmak/emarsoftware/wiki/Tutorial-2.2:-Creating-new-robot-faces)
+* [Creating new robot belly screens](https://github.com/mayacakmak/emarsoftware/wiki/Tutorial-2.3:-Creating-new-robot-belly-screens)
+* [Writing new programs](https://github.com/mayacakmak/emarsoftware/wiki/Tutorial-2.4:-Writing-new-programs)
 
 ### Level 3
 
-* [Getting started as a developer](getting_started_as_developer.md)
-* [Development process and conventions](development_process_conventions.md)
-* [Adding new actions to the robot programming API](adding_new_actions.md)
-* [Adding new inputs/events to the robot programming API](adding_new_inputs.md)
+* [Getting started as a developer](https://github.com/mayacakmak/emarsoftware/wiki/Tutorial-3.1:-Getting-started-as-a-developer)
+* [Development process and conventions](https://github.com/mayacakmak/emarsoftware/wiki/Tutorial-3.2:-Development-process-and-conventions)
+* [Adding new actions to the robot programming API](https://github.com/mayacakmak/emarsoftware/wiki/Tutorial-3.3:-Adding-new-actions-to-the-robot-programming-API)
+* [Adding new inputs/events to the robot programming API](https://github.com/mayacakmak/emarsoftware/wiki/Tutorial-3.4:-Adding-new-inputs-events-to-the-robot-programming-API)
 
