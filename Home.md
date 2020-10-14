@@ -6,7 +6,7 @@ Welcome to the EMAR Software wiki! This wiki documents the software tools develo
 * **Level 2**: Configuring a robot, creating content and writing programs for a robot
 * **Level 3**: Maintaining, improving, and developing new functionalities for robot software tools and administering robots
 
-EMAR project team members who are helping run a design session, field study, or user study will likely only need to Level 1 documentation, while other members who are designing their own study might need to consult Level 2. Level 3 is intended for programmers on the EMAR project.
+EMAR project team members who are helping run a design session, field study, or user study will likely only need to Level 1 documentation, while other members who are designing their own study might need to consult Level 2. Level 3 is intended for programmers on the EMAR project. You can also check this [video tutorial](https://www.youtube.com/watch?v=-1P8-qe1d-A).
 
 ## Software Overview
 
