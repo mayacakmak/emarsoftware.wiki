@@ -4,6 +4,7 @@ _This page is still in progress.._
 
 ### Viewing Robot Programs
 Selecting a robot from the first robot selection dropdown will allow you to view and run, but not edit, the programs that have been saved to this robot. Clicking run will run the program from your computer. In another window/on another computer you can interact with the robot through the web robot.
+**Programs stored on a robot are read only! To make changes and save a program, you must use a program that you created and is stored under "My Programs"!**
 ![](https://i.imgur.com/xC4LpZp.png)
 
 ### Creating Robot Programs
