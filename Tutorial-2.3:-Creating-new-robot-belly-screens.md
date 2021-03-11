@@ -2,7 +2,7 @@
 
 Open the [robot software tools](https://mayacakmak.github.io/emarsoftware/). It will take you to this page:
 
-![robot tools](img/robot-tools.png)
+![robot tools](https://github.com/mayacakmak/emarsoftware/blob/master/img/robot-tools.png)
 
 Click on "Go to frontend tools" as shown in the above image. First, select the robot you want to work on from the top-right most menu. Then, click on "Start Belly Editor".
 
