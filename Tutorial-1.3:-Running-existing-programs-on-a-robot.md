@@ -2,7 +2,7 @@ _This page is still in progress.._
 
 # Running existing programs on a robot (Level 1)
 
-[Open programming tools.](https://mayacakmak.github.io/emarsoftware/robotprogramming/index.html) Click 'Open robot programs' tool. Expand the list of programs for the 'Tutorial Robot' and press Run.
+[Open programming tools.](https://mayacakmak.github.io/emarsoftware/robotprogramming/index.html) Click the 'Open robot programs' tool. Expand the list of programs for the 'Tutorial Robot' and press Run.
 
 ![](https://imgur.com/UZzDO9y.png)
 
