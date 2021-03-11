@@ -1,6 +1,6 @@
 # EMAR Software Wiki
 
-Welcome to the EMAR Software wiki! This wiki documents the software tools developed for creating, controlling, and programming social robots as part of [Project EMAR](https://sites.uw.edu/emar). There are **three **levels of documentation:
+Welcome to the EMAR Software wiki! This wiki documents the software tools developed for creating, controlling, and programming social robots as part of [Project EMAR](https://sites.uw.edu/emar). There are **three** levels of documentation:
 
 * **Level 1**: Running a robot, remote controlling a robot, and starting existing programs on a robot
 * **Level 2**: Configuring a robot, creating content, and writing programs for a robot
