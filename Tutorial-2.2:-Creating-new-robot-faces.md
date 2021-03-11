@@ -1,5 +1,3 @@
-_This page is still in progress.._
-
 # Creating new robot faces
 
 ### All Faces
