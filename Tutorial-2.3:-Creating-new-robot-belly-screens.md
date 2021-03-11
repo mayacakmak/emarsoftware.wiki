@@ -6,11 +6,11 @@ Open the [robot software tools](https://mayacakmak.github.io/emarsoftware/). It 
 
 Click on "Go to frontend tools" as shown in the above image. First, select the robot you want to work on from the top-right most menu. Then, click on "Start Belly Editor".
 
-(image)
+![from end tools](https://github.com/mayacakmak/emarsoftware/blob/master/img/front-end-tools.png)
 
 Now, in "Belly Editing Panel", click on "Create New Belly Screen!".
 
-(image)
+![belly editing panel](https://github.com/mayacakmak/emarsoftware/blob/master/img/belly-editing-panel.png]
 
 If you scroll down to the very bottom of the belly screens, you will see the newly created blank/white belly screen. 
 
