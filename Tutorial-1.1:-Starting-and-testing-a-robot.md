@@ -8,8 +8,14 @@ Open the robot back-end tools on a Chrome browser. From the top-right dropdown m
 
 ## Tablet Robot
 
-Open Chrome. Go to link. Choose robot. Start face renderer. How to make full screen.
-Same for belly renderer. (Include screen shot or image).
+Follow these steps:
+
+* Open Chrome;
+* Go to the link;
+* Choose a robot on the right top of the browser;
+* Start face renderer. How to make full screen;
+* Same for the belly renderer
+
 
 ## Web Robot
 
