@@ -1,5 +1,3 @@
-_This page is still in progress.._
-
 # Configuring a robot and managing content (Level 2)
 
 To access the robot setup tool, head to the [front end panel](https://mayacakmak.github.io/emarsoftware/robotfrontend/index.html),
@@ -17,7 +15,7 @@ Preset text phrases can be added to and removed from the robot to for the robot 
 
 ### Edit Belly Input
 
-Clicking to expand the card titled 'Edit Belly Input' reveals a list of all of the belly screens accessible on this robot. Editing the text or content on these screens will automatically save the updates to the robot. New belly screens can be added or deleted from here. This card will be moved to it's own screen in the near future, and there will be a lot more formatting options, but for now it's here and you can input html formatted text ('<h1>Text!</h1>') to format text manually.
+Clicking to expand the card titled 'Edit Belly Input' reveals a list of all of the belly screens accessible on this robot. Editing the text or content on these screens will automatically save the updates to the robot. New belly screens can be added or deleted from here. This card will be moved to its own screen in the near future, and there will be a lot more formatting options, but for now, it's here and you can input HTML formatted text ('<h1>Text!</h1>') to format text manually.
 ![](https://i.imgur.com/f4tXXWs.png)
 
 ### Select Robot Sounds
